@@ -15,7 +15,7 @@
 
 ## 🏆 Certifications
 - ✅ **[Kaggle — Python](certificates/kaggle-python.png)** (September 17, 2026)
-- ✅ **Kaggle — Intro to Programming**
+- ✅ **[Kaggle — Intro to Programming](https://www.kaggle.com/learn/certification/mmbestksd/intro-to-programming)** (September 4, 2026)
 
 ## 🛠️ Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
