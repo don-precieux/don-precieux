@@ -14,7 +14,7 @@
 `Python` · `Pandas` · `Machine Learning` · `Statistics` · `SQL` · `Data Visualization`
 
 ## 🏆 Certifications
-- ✅ **Kaggle — Python** (September 17, 2026)
+- ✅ **[Kaggle — Python](certificates/kaggle-python.png)** (September 17, 2026)
 - ✅ **Kaggle — Intro to Programming**
 
 ## 🛠️ Tools
